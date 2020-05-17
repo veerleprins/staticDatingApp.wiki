@@ -1,9 +1,9 @@
 **Front-end:**
-- [Progressive enhancement]()
-- [Progressive disclosure]()
-- [Scope]()
-- [Context]()
-- [Hoisting]()
+- [Progressive enhancement](https://github.com/veerleprins/staticDatingApp/wiki/ProgressiveEnhancement)
+- [Progressive disclosure](https://github.com/veerleprins/staticDatingApp/wiki/ProgressiveDisclosure)
+- [Scope](https://github.com/veerleprins/staticDatingApp/wiki/Scope)
+- [Context](https://github.com/veerleprins/staticDatingApp/wiki/Context)
+- [Hoisting](https://github.com/veerleprins/staticDatingApp/wiki/Hoisting)
 - [High order functions]()
 - [Prototypes in JavaScript]()
 - [Closures]()
@@ -11,4 +11,4 @@
 - [Callbacks]()
 - [Async programming]()
 
-[Resources]()
+[Resources](https://github.com/veerleprins/staticDatingApp/wiki/Resources)
