@@ -3,6 +3,7 @@ This are all the resources I've used:
 2. Engel, D. (2019, June 11). Scope vs. Context in JavaScript - Better Programming. Retrieved April 10, 2020, from https://medium.com/better-programming/scope-vs-context-in-javascript-b31818f58558
 3. Tsai, M. (2018, November 27). JavaScript: Introduction to Scope (function scope, block scope). Retrieved May 16, 2020, from https://dev.to/sandy8111112004/javascript-introduction-to-scope-function-scope-block-scope-d11
 4. Witkowski, M. (2017, 6 oktober). The many faces of this. Geraadpleegd op 5 mei 2020, van https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e
+5. Patro, N. C. (2018, 1 februari). JavaScript — all about “this” keyword. Geraadpleegd op 20 mei 2020, van https://codeburst.io/all-about-this-and-new-keywords-in-javascript-38039f71780c
 
 
 https://www.w3schools.com/js/js_htmldom_nodes.asp
