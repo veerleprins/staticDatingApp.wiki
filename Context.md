@@ -15,29 +15,55 @@ also called the *execution context* that refers to [scoping](https://github.com/
 console.log(this);
 ```
 The output will be something like this:
+
+
 <img alt="Screenshot window object" src="https://user-images.githubusercontent.com/35265583/83445867-0fefce80-a44e-11ea-81bf-3936c70a55c4.png">
 
 ### 2. Object space
-When we invoke the keyword ```this``` in a *new object*, we see all the information about that specific object. This is very similar to global space, but specifically for the new object.
+When we invoke the keyword ```this``` in a *new object*, we see all the information about that specific object. This is very similar to the global space, but specifically for the new object.
 
 #### Example object space
 ```javascript
-const contextObject = {
-  firstFunction () {
-    return this;
+var obj = {
+  firstFunction : function() {
+    return 'this is a keyword';
   },
-  secondFunction () {
-    return 'This is the context in a object space';
+  thisObject : function() {
+    return this;
+  }
+};
+
+console.log(obj.thisObject());
+```
+
+OUTPUT: 
+```javascript
+{
+  firstFunction: [Function: firstFunction],
+  thisObject: [Function: thisObject]
+}
+```
+
+### 3. Classes
+...
+
+#### Example class
+```javascript
+class Person {
+  constructor (name, age) {
+    this.name = name;
+    this.age = age;
+  }
+  whatIsThis () {
+    return this;
   }
 }
 
-contextObject.firstObject();
+let newPerson = new Person('John', 33);
+console.log(newPerson.whatIsThis());
 ```
 
-```
 OUTPUT:
-
+```javascript
+Person { name: 'John', age: 33 }
 ```
-
-
-### 3. Classes
