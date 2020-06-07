@@ -4,6 +4,7 @@
 - [Scope](https://github.com/veerleprins/staticDatingApp/wiki/Scope)
 - [Context](https://github.com/veerleprins/staticDatingApp/wiki/Context)
 - [Hoisting](https://github.com/veerleprins/staticDatingApp/wiki/Hoisting)
+- [Closures](https://github.com/veerleprins/staticDatingApp/wiki/Closures)
 - [High order functions]()
 - [Prototypes in JavaScript]()
 - [Closures]()
