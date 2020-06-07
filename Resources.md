@@ -4,7 +4,9 @@ This are all the resources I've used:
 3. Tsai, M. (2018, November 27). JavaScript: Introduction to Scope (function scope, block scope). Retrieved May 16, 2020, from https://dev.to/sandy8111112004/javascript-introduction-to-scope-function-scope-block-scope-d11
 4. Witkowski, M. (2017, 6 oktober). The many faces of this. Geraadpleegd op 5 mei 2020, van https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e
 5. Patro, N. C. (2018, 1 februari). JavaScript — all about “this” keyword. Geraadpleegd op 20 mei 2020, van https://codeburst.io/all-about-this-and-new-keywords-in-javascript-38039f71780c
-
+6. Gisder-Dubé, L. (2018, 21 december). How to understand the keyword this and context in JavaScript. Geraadpleegd op 7 juni 2020, van https://www.freecodecamp.org/news/how-to-understand-the-keyword-this-and-context-in-javascript-cd624c6b74b8/
+7. P. (2018, 30 januari). Understanding the “this” Keyword in JavaScript - Better Programming. Geraadpleegd op 7 juni 2020, van https://medium.com/better-programming/understanding-the-this-keyword-in-javascript-cb76d4c7c5e8#:%7E:text=%E2%80%9Cthis%E2%80%9D%20Refers%20to%20an%20Invoker,contains%20the%20method%20being%20invoked
+8. 
 
 https://www.w3schools.com/js/js_htmldom_nodes.asp
 
@@ -22,11 +24,3 @@ https://flaviocopes.com/javascript-loops-map-filter-reduce-find/
 
 
 https://eloquentjavascript.net/05_higher_order.html
-
-https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e
-
-https://medium.com/better-programming/scope-vs-context-in-javascript-b31818f58558
-
-https://medium.com/backticks-tildes/understanding-hoisting-and-scoping-in-javascript-39ea7b41e31
-
-https://medium.com/better-programming/understanding-the-this-keyword-in-javascript-cb76d4c7c5e8#:~:text=%E2%80%9Cthis%E2%80%9D%20Refers%20to%20an%20Invoker,contains%20the%20method%20being%20invoked. 
