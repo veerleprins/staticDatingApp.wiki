@@ -9,6 +9,9 @@ This are all the resources I've used:
 8. Sandhu, S. (2018, 27 augustus). What is Hoisting in JavaScript? - JavaScript In Plain English. Geraadpleegd op 5 juni 2020, van https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1
 9. Morelli, B. (2017, 9 oktober). JavaScript: What is Hoisting? Geraadpleegd op 9 juni 2020, van https://codeburst.io/javascript-what-is-hoisting-dfa84512dd28
 10. Arora, S. (2018, 10 september). Hoisting in Modern JavaScript — let, const, and var. Geraadpleegd op 9 juni 2020, van https://blog.bitsrc.io/hoisting-in-modern-javascript-let-const-and-var-b290405adfda
+11. Deb, S. (2019, 27 november). What are Closures in JavaScript & How Do They Work? Geraadpleegd op 10 juni 2020, van https://www.edureka.co/blog/closures-in-javascript/
+12. Arora, S. (2018b, 24 september). Understanding Closures in JavaScript. Geraadpleegd op 10 juni 2020, van https://blog.bitsrc.io/a-beginners-guide-to-closures-in-javascript-97d372284dda
+13. Web Dev Simplified. (2019). Learn Closures In 7 Minutes [Videobestand]. YouTube. Geraadpleegd van https://www.youtube.com/watch?v=3a0I8ICR1Vg
 
 https://www.w3schools.com/js/js_htmldom_nodes.asp
 

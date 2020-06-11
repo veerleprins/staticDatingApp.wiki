@@ -5,11 +5,5 @@
 - [Context](https://github.com/veerleprins/staticDatingApp/wiki/Context)
 - [Hoisting](https://github.com/veerleprins/staticDatingApp/wiki/Hoisting)
 - [Closures](https://github.com/veerleprins/staticDatingApp/wiki/Closures)
-- [High order functions]()
-- [Prototypes in JavaScript]()
-- [Closures]()
-- [.map, .filter, .reduce]()
-- [Callbacks]()
-- [Async programming]()
 
 [Resources](https://github.com/veerleprins/staticDatingApp/wiki/Resources)
